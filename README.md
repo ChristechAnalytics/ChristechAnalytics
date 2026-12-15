@@ -2,7 +2,7 @@
 
 **AI Engineer** in Lagos, Nigeria. I build production AI systems around vision-language models and LLMs, and I measure everything.
 
-[LinkedIn](https://www.linkedin.com/in/onyenekechristopher) · [Portfolio](https://datascienceportfol.io/conyeneke1)
+[LinkedIn](https://www.linkedin.com/in/onyenekechristopher) · [Portfolio](https://christechanalytics.github.io/)
 
 ## What I'm working on
 
